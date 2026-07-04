@@ -1,0 +1,4 @@
+Entanglement Structures Comparison:
+  Entanglement: linear   | Relative L2 Error: 0.515288
+  Entanglement: circular | Relative L2 Error: 0.623895
+  Entanglement: none     | Relative L2 Error: 0.511949
